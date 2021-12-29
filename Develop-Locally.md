@@ -1,6 +1,3 @@
-
-## Develop Locally
-
 Github stars, image thumbnails and last commit date are generated at build time when this site is deployed to Netlify. Basically the Netlify site runs `npm run deploy`
 
 This site is built on [Hugo](https://gohugo.io/)
