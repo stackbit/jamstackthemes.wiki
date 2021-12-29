@@ -1,1 +1,1 @@
-Welcome to the jamstackthemes wiki!
+[Develop Locally](https://github.com/stackbit/jamstackthemes/wiki/Develop-Locally)
